@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-healthcare-realtime-api",
+  "iv": "gtWHu3NNLx15TkVn",
+  "authTag": "smi6ZEmbJ_q-l9BBUaamJQ",
+  "ciphertext": "aFrvLJpZ9rkyMgtgfCJaT46v-SiloOTPIQLQReF2-6phpTWWhYnJb_2VE3sHimK2r8LdBjKOz6afd9V9IB2X00FHKFmdz_8u78kHkYUQYp3ibURm2KBx3O9h8or48Yf__wnZM8jDrXPmk3CR0KOUwuztU6j_zvrCnpwCiRhRvER8lRSPc7slLuRh5zRVjY83pQi08nRPk3wbQvZA6MEmDjP0vFUmCJVE-XlOZSaihGOF3kH9mvEQJyZ5IA29ygqa_G0d9EyMhkksqFgO92QgD6ATMigsO0pG19-rlTzyDBFGjwsglHu_Zz1dhasmqHu01lMyL_xLbWCZ9m0dezNRDM3LJqU3alzyPqmekuZ7hF8dsetZWHhjoAuLz3FppoJelFTKwoHuToRsu_UK75yqJHjxgK-I11A5mGGIXVGTwqqujqN1_8SCQO_1RwWmBnEXv6G5Ivij_P6nyidEmaJrTMqSY5l8fiF9byLZQ3VGq0gbA4x7Fz-dTQQdS-tDTkUIrZjVyUL5z8RiXAwAedJ3Pf_72or7oaM7cAs57CFN4N3W-bhsoSaGwtBkgV5N9svi-Lm_wRujobzdnyhaC5lum0IgoXdVd5qONfu69RfdTO7sVAL5bqx2ivp2-AJqYpHYqNVxamjNIKUXkMn5-8sj8g_kRpHqlIKQlxASfcDkEw7bmoiCWk-g50Co-a2YaRxmVnEXrIGj9DctqtpAy3rY3zsneaK9DZG3AmiMyrgLzWVcaRW0JpXJ2DFqw5yZ8epf6gT2xIYa9g",
+  "encryptedAt": "2026-12-11T08:08:35.761Z"
+}
